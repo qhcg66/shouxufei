@@ -1,12 +1,12 @@
 /* ============================================================
  * 逐合约真实保证金（交易所官方结算参数，脚本自动生成，勿手改）
- * 数据来源：上期所 20261223；能源中心 20261223；郑商所 20261223；中金所 20261221；广期所 latest（沿用）
+ * 数据来源：上期所 20261224；郑商所 20261217；中金所 20261221；能源中心 20261223（沿用）；广期所 latest（沿用）（沿用）
  * 由 update-margins.js 自动生成（GitHub Actions 每日定时更新）。
  * 字段：m=投机保证金%, h=套保保证金%, fee=手续费, feeType=fixed|rate, feeToday=平今手续费
  * 说明：标注“沿用”的交易所表示本次抓取失败，保留上一次成功数据；大商所由九期网数据补全。
  * ============================================================ */
-var MARGIN_LIVE_DATE = "2026-12-23";
-var MARGIN_LIVE_SOURCES = ["上期所 20261223","能源中心 20261223","郑商所 20261223","中金所 20261221","广期所 latest（沿用）"];
+var MARGIN_LIVE_DATE = "2026-12-24";
+var MARGIN_LIVE_SOURCES = ["上期所 20261224","郑商所 20261217","中金所 20261221","能源中心 20261223（沿用）","广期所 latest（沿用）（沿用）"];
 var MARGIN_LIVE = {
   "ad2701": {m: 10, h: 10},
   "ad2702": {m: 10, h: 9},
@@ -245,9 +245,9 @@ var MARGIN_LIVE = {
   "lu2711": {m: 16, h: 15},
   "lu2712": {m: 16, h: 15},
   "ma701": {m: 10, fee: 1, feeType: "rate", feeToday: 1},
-  "ma702": {m: 7, fee: 1, feeType: "rate", feeToday: 1},
-  "ma703": {m: 7, fee: 1, feeType: "rate", feeToday: 1},
-  "ma704": {m: 7, fee: 1, feeType: "rate", feeToday: 1},
+  "ma702": {m: 11, fee: 1, feeType: "rate", feeToday: 1},
+  "ma703": {m: 11, fee: 1, feeType: "rate", feeToday: 1},
+  "ma704": {m: 11, fee: 1, feeType: "rate", feeToday: 1},
   "ma705": {m: 7, fee: 1, feeType: "rate", feeToday: 1},
   "ma706": {m: 7, fee: 1, feeType: "rate", feeToday: 1},
   "ma707": {m: 7, fee: 1, feeType: "rate", feeToday: 1},
@@ -337,8 +337,8 @@ var MARGIN_LIVE = {
   "pk712": {m: 7, fee: 2, feeType: "fixed", feeToday: 2},
   "pl701": {m: 10, fee: 3, feeType: "fixed", feeToday: 0},
   "pl702": {m: 7, fee: 3, feeType: "fixed", feeToday: 0},
-  "pl703": {m: 7, fee: 3, feeType: "fixed", feeToday: 0},
-  "pl704": {m: 7, fee: 3, feeType: "fixed", feeToday: 0},
+  "pl703": {m: 11, fee: 3, feeType: "fixed", feeToday: 0},
+  "pl704": {m: 11, fee: 3, feeType: "fixed", feeToday: 0},
   "pl705": {m: 7, fee: 3, feeType: "fixed", feeToday: 0},
   "pl706": {m: 7, fee: 3, feeType: "fixed", feeToday: 0},
   "pl707": {m: 7, fee: 3, feeType: "fixed", feeToday: 0},
@@ -366,8 +366,8 @@ var MARGIN_LIVE = {
   "pr711": {m: 7, fee: 0.5, feeType: "rate", feeToday: 0},
   "pr712": {m: 7, fee: 0.5, feeType: "rate", feeToday: 0},
   "px701": {m: 15, fee: 1, feeType: "rate", feeToday: 0},
-  "px702": {m: 7, fee: 1, feeType: "rate", feeToday: 0},
-  "px703": {m: 7, fee: 1, feeType: "rate", feeToday: 0},
+  "px702": {m: 11, fee: 1, feeType: "rate", feeToday: 0},
+  "px703": {m: 11, fee: 1, feeType: "rate", feeToday: 0},
   "px704": {m: 7, fee: 1, feeType: "rate", feeToday: 0},
   "px705": {m: 7, fee: 1, feeType: "rate", feeToday: 0},
   "px706": {m: 7, fee: 1, feeType: "rate", feeToday: 0},
@@ -537,8 +537,8 @@ var MARGIN_LIVE = {
   "t2709": {m: 2},
   "ta701": {m: 10, fee: 3, feeType: "fixed", feeToday: 0},
   "ta702": {m: 7, fee: 3, feeType: "fixed", feeToday: 0},
-  "ta703": {m: 7, fee: 3, feeType: "fixed", feeToday: 0},
-  "ta704": {m: 7, fee: 3, feeType: "fixed", feeToday: 0},
+  "ta703": {m: 11, fee: 3, feeType: "fixed", feeToday: 0},
+  "ta704": {m: 11, fee: 3, feeType: "fixed", feeToday: 0},
   "ta705": {m: 7, fee: 3, feeType: "fixed", feeToday: 0},
   "ta706": {m: 7, fee: 3, feeType: "fixed", feeToday: 0},
   "ta707": {m: 7, fee: 3, feeType: "fixed", feeToday: 0},
